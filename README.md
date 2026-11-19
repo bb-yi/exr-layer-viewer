@@ -1,6 +1,10 @@
 # EXR Layer Viewer
 
-Windows 上的多层 OpenEXR 查看器，支持浏览渲染序列、切换 Pass 和通道、调整曝光与色彩空间，以及查看像素数值。
+EXR Layer Viewer 是面向动画渲染和合成检查的 Windows 桌面查看器。打开一张 OpenEXR，即可浏览同目录的逐帧序列，切换成片、深度、法线等 Pass，并在预览中调整曝光、切换色彩空间或查看像素数值。
+
+![EXR Layer Viewer 主界面，左侧为帧序列与 Pass 列表，中间为渲染预览，右侧为显示设置](docs/interface.png)
+
+截图中的演示 EXR 包含 `Image`、`Depth`、`Normal` 和 `Object Mask` 四个 Pass。
 
 ## 支持格式
 
