@@ -20,6 +20,8 @@ EXR Layer Viewer 是面向动画渲染和合成检查的 Windows 桌面查看器
 
 可以在资源管理器的「打开方式」里选中 `EXRLayerViewer.exe`，将它设为 `.exr` 的默认应用。此后双击图像会打开该文件并列出同目录的图像。打开失败时，可运行 `setup_dependencies.bat` 查看依赖安装结果。
 
+PowerShell 中可用 `py -3.13 .\setup_dependencies.py` 执行同一套安装步骤。
+
 ```powershell
 .\EXRLayerViewer.exe --folder "C:\renders"
 .\EXRLayerViewer.exe "C:\renders\frame 0001.exr"
