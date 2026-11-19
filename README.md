@@ -16,7 +16,7 @@ EXR Layer Viewer 是面向动画渲染和合成检查的 Windows 桌面查看器
 
 1. 在 [Releases](https://github.com/bb-yi/exr-layer-viewer/releases/latest) 下载 Windows x64 ZIP，完整解压到可以写入的固定目录。
 2. 安装 [Python 3.13 x64](https://www.python.org/downloads/windows/)，并安装它的 Python Launcher。运行环境为 Windows 10（1809 或更新）或 Windows 11 x64。
-3. 联网双击 `setup_dependencies.bat`。它会在解压目录创建 `.venv` 并安装经过验证的依赖版本。看到 `Setup complete` 后，双击 `EXRLayerViewer.exe`，再点「打开目录」。
+3. 联网双击 `setup_dependencies.bat`。它会在解压目录创建 `.venv` 并安装经过验证的依赖版本，下载中断时会尝试续传。看到 `Setup complete` 后，双击 `EXRLayerViewer.exe`，再点「打开目录」。
 
 可以在资源管理器的「打开方式」里选中 `EXRLayerViewer.exe`，将它设为 `.exr` 的默认应用。此后双击图像会打开该文件并列出同目录的图像。打开失败时，可运行 `setup_dependencies.bat` 查看依赖安装结果。
 

@@ -21,7 +21,8 @@ def main() -> int:
         commands = (
             ("-c", "import sys, sysconfig; raise SystemExit(sys.version_info[:2] != (3, 13) "
                    "or sysconfig.get_platform() != 'win-amd64')"),
-            ("-m", "pip", "install", "--disable-pip-version-check", "--only-binary=:all:",
+            ("-m", "pip", "install", "--disable-pip-version-check", "--only-binary=:all:", "pip==25.3"),
+            ("-m", "pip", "install", "--disable-pip-version-check", "--only-binary=:all:", "--resume-retries=5",
              "-r", str(directory / "requirements.txt")),
             ("-m", "pip", "check"),
             ("-c", "import numpy, OpenImageIO, PIL; from PyQt6.QtWidgets import QApplication; app = QApplication([])"),
