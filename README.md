@@ -14,17 +14,15 @@ EXR Layer Viewer 是面向动画渲染和合成检查的 Windows 桌面查看器
 
 ## 安装与启动
 
-下载仓库并解压到固定目录。安装 Windows x64 版 Python 3.13，在仓库目录打开 PowerShell，安装依赖。
+1. 在 [Releases](https://github.com/bb-yi/exr-layer-viewer/releases/latest) 下载 Windows x64 ZIP，完整解压到可以写入的固定目录。
+2. 安装 [Python 3.13 x64](https://www.python.org/downloads/windows/)，并安装它的 Python Launcher。运行环境为 Windows 10（1809 或更新）或 Windows 11 x64。
+3. 联网双击 `setup_dependencies.bat`。它会在解压目录创建 `.venv` 并安装经过验证的依赖版本。看到 `Setup complete` 后，双击 `EXRLayerViewer.exe`，再点「打开目录」。
+
+可以在资源管理器的「打开方式」里选中 `EXRLayerViewer.exe`，将它设为 `.exr` 的默认应用。此后双击图像会打开该文件并列出同目录的图像。打开失败时，可运行 `setup_dependencies.bat` 查看依赖安装结果。
 
 ```powershell
-py -3.13 -m pip install -r .\requirements.txt
-```
-
-双击 `EXRLayerViewer.exe` 打开窗口，再点「打开目录」。也可以在资源管理器的「打开方式」里选中 `EXRLayerViewer.exe` 并设为 `.exr` 的默认应用。双击图像后，查看器会直接打开该文件并列出同目录的图像。启动有问题时，运行 `launch_exr_viewer.bat` 可检查依赖。
-
-```powershell
-py -3.13 .\app.py --folder "C:\renders"
-py -3.13 .\app.py "C:\renders\frame 0001.exr"
+.\EXRLayerViewer.exe --folder "C:\renders"
+.\EXRLayerViewer.exe "C:\renders\frame 0001.exr"
 ```
 
 ## 操作
@@ -46,7 +44,7 @@ py -3.13 .\app.py "C:\renders\frame 0001.exr"
 ## 无界面检查
 
 ```powershell
-py -3.13 .\app.py --probe "C:\renders\frame 0001.exr"
+.\.venv\Scripts\python.exe .\app.py --probe "C:\renders\frame 0001.exr"
 ```
 
 这会列出全部 part、通道、尺寸和文件色彩标记。该命令只使用图像处理依赖。
